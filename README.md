@@ -62,3 +62,4 @@ Set up your own default document and export presets on day one. A saved preset f
 Corel and Corel Draw are trademarks of Corel Corporation. This page is an independent overview and is not affiliated with or endorsed by the vendor. Features and behaviour may change between releases.
 
 <!-- m:766ec3a330 -->
+
